@@ -78,7 +78,7 @@ class Window(QWidget, Ui_Window):
         self._updateStateWhileRenaming()
 
     def _updateStateWhileRenaming(self):
-        self.loadFilesButton.setEnable(False)
+        self.loadFilesButton.setEnabled(False)
         self.renameFilesButton.setEnabled(False)
 
     def _runRenamerThread(self):
