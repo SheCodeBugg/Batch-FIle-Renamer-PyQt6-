@@ -33,7 +33,7 @@
      </property>
     </widget>
    </item>
-   <item row="1" column="0" colspan="2">
+   <item row="1" column="0">
     <widget class="QLineEdit" name="dirEdit">
      <property name="minimumSize">
       <size>
@@ -73,7 +73,7 @@
      <property name="orientation">
       <enum>Qt::Orientation::Horizontal</enum>
      </property>
-     <widget class="QWidget" name="">
+     <widget class="QWidget" name="layoutWidget">
       <layout class="QVBoxLayout" name="verticalLayout">
        <item>
         <widget class="QLabel" name="label_2">
@@ -88,11 +88,11 @@
         </widget>
        </item>
        <item>
-        <widget class="QListView" name="srcFileList"/>
+        <widget class="QListWidget" name="srcFileList"/>
        </item>
       </layout>
      </widget>
-     <widget class="QWidget" name="">
+     <widget class="QWidget" name="layoutWidget">
       <layout class="QVBoxLayout" name="verticalLayout_2">
        <item>
         <widget class="QLabel" name="label_3">
@@ -107,7 +107,7 @@
         </widget>
        </item>
        <item>
-        <widget class="QListView" name="dstFileList"/>
+        <widget class="QListWidget" name="dstFileList"/>
        </item>
       </layout>
      </widget>
@@ -189,7 +189,7 @@
      </property>
     </widget>
    </item>
-   <item row="5" column="0" colspan="3">
+   <item row="5" column="0">
     <widget class="QProgressBar" name="progressBar">
      <property name="value">
       <number>0</number>
